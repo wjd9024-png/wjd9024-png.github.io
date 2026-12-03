@@ -4,7 +4,7 @@
 // ─────────────────────────────────────────────
 
 export const profile = {
-  name: 'Your Name', // TODO: 본인 이름
+  name: '오유정',
   role: 'Backend · AI Developer',
   headline: 'LLM을 화면 뒤에서 안전하게 돌아가는 서비스로 만듭니다',
   intro:
@@ -14,7 +14,7 @@ export const profile = {
   status: 'SSAFY 16기 (Python 트랙) 교육 중', // TODO: 필요하면 수정
   links: {
     github: 'https://github.com/wjd9024-png',
-    email: '', // TODO: 공개할 이메일 (비워 두면 표시되지 않음)
+    email: 'wjd9024@gmail.com',
     blog: '', // TODO: 기술 블로그가 있으면 입력
   },
   keywords: ['RAG', 'LLM Agent', 'Django', 'FastAPI', 'REST API', 'Vector DB'],
@@ -89,7 +89,7 @@ export const featured = [
       '일정 계산 규칙과 도구 연동을 테스트 코드로 검증',
     ],
     stack: ['Python', 'LLM Agent', 'Tool Calling', 'FastAPI', 'K-MOOC / Q-Net / NCS API', 'pytest'],
-    links: { github: '' }, // TODO: 저장소 주소
+    links: { github: 'https://github.com/wjd9024-png?tab=repositories' },
   },
   {
     id: 'book-ai',
@@ -107,7 +107,7 @@ export const featured = [
     ],
     result: ['텍스트 추천 + 이미지 생성·분석 + TTS 멀티모달 흐름 구현'],
     stack: ['Django', 'FastAPI', 'Structured Outputs', 'Guardrail', 'TTS'],
-    links: { github: '' },
+    links: { github: 'https://github.com/wjd9024-png?tab=repositories' },
   },
   {
     id: 'toss-comments',
@@ -124,7 +124,7 @@ export const featured = [
     ],
     result: ['수집부터 정제, LLM 분석, 웹 화면까지 이어지는 데이터 파이프라인 구현'],
     stack: ['Selenium', 'Pandas', '정규식', 'LLM', 'Django'],
-    links: { github: '' },
+    links: { github: 'https://github.com/wjd9024-png?tab=repositories' },
   },
 ]
 
