@@ -59,7 +59,7 @@ export const skills = [
   { group: 'Language', items: ['Python', 'JavaScript'], proof: '모든 프로젝트' },
   { group: 'Backend', items: ['Django / DRF', 'FastAPI', 'REST API 설계', 'Pydantic', '인증'], proof: 'PLANICORN, AI 도서 추천, Book Threads' },
   { group: 'AI / LLM', items: ['RAG', 'LangChain', 'LangGraph', 'LLM API', 'Tool Calling', 'Prompt Engineering', 'Structured Outputs', 'Guardrail'], proof: 'AstroKnow, PLANICORN, AI 도서 추천' },
-  { group: 'Data', items: ['ChromaDB', 'SQLite', 'Pandas', 'Selenium', '정규표현식', 'IQR 통계', 'JSON / XML', '공공 API 연동'], proof: 'AstroKnow, PLANICORN, 댓글 분석' },
+  { group: 'Data', items: ['ChromaDB', 'SQLite', 'Pandas', '정규표현식', 'IQR 통계', 'JSON / XML', '공공 API 연동'], proof: 'AstroKnow, PLANICORN, 댓글 분석' },
   { group: 'Frontend', items: ['Vue 3', 'JavaScript DOM', 'Axios', 'HTML / CSS', 'Bootstrap', 'Streamlit'], proof: '이 포트폴리오, PLANICORN, AstroKnow' },
   { group: 'Tools', items: ['Git / GitHub', 'GitLab', 'VS Code', 'Postman', 'pytest', 'Render 배포'], proof: 'PLANICORN 배포, 관통 프로젝트' },
   { group: 'Algorithm', items: ['BFS', 'DFS', '백트래킹', '다익스트라', 'DP'], proof: '알고리즘 문제 학습' },
