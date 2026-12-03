@@ -79,7 +79,7 @@ export const projects = [
     type: '개인 프로젝트 · SSAFY AI 코어 3회차',
     status: 'MVP 완성 · Render 배포',
     featured: true,
-    cover: '/images/planicorn/cover.jpg',
+    cover: '/images/planicorn/logo.jpg',
     summary:
       '여러 학습 목표와 평일·주말 공부 가능 시간을 입력하면 월간 달력에 날짜별·시간대별 학습 계획을 짜 주는 Agent 서비스. K-MOOC·Q-Net·NCS 공공 API를 Tool로 조회해 참고 강좌, 추천 자격증, 직무 정보를 함께 보여 줍니다.',
     role: '1인 개발 (기획 · 설계 · Agent · 백엔드 · 프론트엔드 · 테스트 · 배포)',
