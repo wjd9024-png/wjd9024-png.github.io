@@ -1,6 +1,6 @@
 # 포트폴리오 (Vue 3 + Vite)
 
-백엔드 · AI 개발자 포트폴리오 사이트입니다. `main` 브랜치에 push하면 GitHub Actions가 빌드해서 GitHub Pages에 배포합니다.
+백엔드 · AI 개발자 포트폴리오 사이트입니다. `master` 브랜치에 push하면 GitHub Actions가 빌드해서 GitHub Pages에 배포합니다.
 
 ## 내용 수정
 
