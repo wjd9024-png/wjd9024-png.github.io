@@ -5,6 +5,7 @@
 
 export const profile = {
   name: '오유정',
+  nameEn: 'OH YUJEONG',
   role: 'Backend · AI Developer',
   headline: 'LLM을 화면 뒤에서 안전하게 돌아가는 서비스로 만듭니다',
   intro:
@@ -171,4 +172,38 @@ export const education = [
     desc: 'Python 트랙. 매주 관통 프로젝트로 Python → API → 웹 → Django → LLM → REST API → 비동기 → RAG·에이전트까지 단계적으로 학습',
   },
   // TODO: 학교·전공, 자격증 등을 추가하세요
+]
+
+// ─────────────────────────────────────────────
+// 별자리 지도: 프로젝트 하나가 별 하나
+//  x, y: 지도 안 위치(%) · mag: 1(대표작) / 2(협업·서비스) / 3(학습)
+//  ref: featured의 id (자세히 보기 연결), 없으면 desc만 보여 줌
+// ─────────────────────────────────────────────
+export const starMap = {
+  stars: [
+    { id: 'basics', name: '관통 01–04', sub: 'Python · 웹 기초', x: 14, y: 70, mag: 3,
+      desc: 'JSON 데이터 분석, 외부 API + TTS, 반응형 웹, Django 인증까지 기초를 다진 시기예요.' },
+    { id: 'toss-comments', name: '댓글 분석', sub: '크롤링 + LLM', x: 30, y: 42, mag: 2, ref: 'toss-comments' },
+    { id: 'astroknow', name: 'AstroKnow', sub: 'RAG · 1등성', x: 47, y: 58, mag: 1, ref: 'astroknow' },
+    { id: 'book-threads', name: 'Book Threads', sub: '2인 협업', x: 58, y: 84, mag: 2,
+      desc: '도서 커뮤니티 2인 협업. CRUD, 좋아요·댓글·팔로우, AI 작가 정보·표지 생성. feature 브랜치와 Merge Request로 협업했어요.' },
+    { id: 'book-ai', name: 'AI 도서 추천', sub: 'Django + FastAPI', x: 57, y: 24, mag: 2, ref: 'book-ai' },
+    { id: 'planicorn', name: 'PLANICORN', sub: 'Agent · 1등성', x: 80, y: 52, mag: 1, ref: 'planicorn' },
+    { id: 'rest', name: 'REST · 비동기', sub: 'DRF · axios', x: 88, y: 82, mag: 3,
+      desc: 'ERD 설계와 API 명세, DRF 검색 기능, axios 비동기 처리(CSRF, XSS 방지)까지 서비스의 뼈대를 익혔어요.' },
+  ],
+  links: [
+    ['basics', 'toss-comments'], ['toss-comments', 'astroknow'], ['astroknow', 'book-ai'],
+    ['astroknow', 'book-threads'], ['book-ai', 'planicorn'], ['planicorn', 'rest'],
+  ],
+}
+
+// 성장 궤도 (바깥 궤도 위 점들, angle: 0=오른쪽, 시계 방향 각도)
+export const orbit = [
+  { when: '7월 · Python', what: 'JSON 데이터 분석', angle: 172 },
+  { when: '9–10월 · 웹', what: 'API, 반응형, Django', angle: 235 },
+  { when: '10월 · 데이터+LLM', what: '크롤링, AstroKnow', angle: 115 },
+  { when: '11월 · 서비스', what: 'FastAPI, REST, 협업', angle: 300 },
+  { when: '11월 · 에이전트', what: 'PLANICORN MVP', angle: 62 },
+  { when: '12월 · 다음 궤도', what: '최종 프로젝트', angle: 8 },
 ]
